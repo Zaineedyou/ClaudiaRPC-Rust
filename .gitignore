@@ -1,0 +1,7 @@
+/target
+/profiles.json
+/last_profile.txt
+Cargo.lock
+.env
+*.log
+.DS_Store
