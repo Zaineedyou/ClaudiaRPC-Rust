@@ -1,0 +1,10 @@
+services:
+  claudia-rpc:
+    build: .
+    ports:
+      - "8080:8080"
+    volumes:
+      - ./data:/app/data
+    environment:
+      - RUST_LOG=claudia_rpc=info,tower_http=info
+    restart: unless-stopped
